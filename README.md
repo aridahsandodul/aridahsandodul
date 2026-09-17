@@ -1,6 +1,6 @@
 ## Arid Ahsan Dodul
 
-Data annotator in Dhaka, Bangladesh. **Image, video, text and audio.** I document the decisions behind the labels, not just the labels.
+Data annotator in Dhaka, Bangladesh. **Image, video, text and audio.** I document the decisions behind the labels.
 
 ### What I have delivered
 
