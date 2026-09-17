@@ -21,7 +21,7 @@ Before that: **1,200 to 1,300 images a day** in production on an aquaculture com
 
 ### How I work
 
-**Twenty-seven edge cases and twenty-nine rulings are written down**, with the reasoning, because the decision matters more than the label and a decision nobody recorded gets made differently next week.
+**Edge cases get written down with the reasoning**, because the decision matters more than the label and a decision nobody recorded gets made differently next week.
 
 **I state limits.** The comparisons in that portfolio measure repeatability for one annotator across tools. They do not establish inter-annotator agreement or independent accuracy, and they say so.
 
