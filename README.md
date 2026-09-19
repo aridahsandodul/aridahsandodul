@@ -6,7 +6,7 @@ Data annotator in Dhaka, Bangladesh. **Image, video, text and audio.** I documen
 
 | Modality | Work | Platform |
 |---|---|---|
-| **Image** | 10 images, four annotation types, on five platforms | CVAT, Roboflow, Supervisely, Label Studio, Labelbox |
+| **Image** | 10-image comparison across five platforms; Roboflow used a 5-image polygon/mask subset | CVAT, Roboflow, Supervisely, Label Studio, Labelbox |
 | **Video** | 300 frames, 6 tracks, 762 hand-placed boxes | CVAT |
 | **Text** | 22 documents, 405 entity spans, 938 records | Label Studio |
 | **Audio** | 12 conversational clips, 323 regions, 1,185 records | Label Studio |
@@ -15,7 +15,7 @@ Before that: **1,200 to 1,300 images a day** in production on an aquaculture com
 
 ### Two repositories
 
-**[fish-annotation-portfolio](https://github.com/aridahsandodul/fish-annotation-portfolio)** — the work. Exports, schemas, screenshots, and a guidelines document taken through seventeen dated revisions, each one tied to the specific frame that broke the previous rule.
+**[fish-annotation-portfolio](https://github.com/aridahsandodul/fish-annotation-portfolio)** — the work. Exports, schemas, screenshots, and a guidelines document taken through seventeen dated revisions with recorded reasons.
 
 **[annotation-export-qa](https://github.com/aridahsandodul/annotation-export-qa)** — the checks that read an export and report what is wrong with it. **Its main document is a record of five checks I wrote that were wrong**, why each was wrong, and which ones I deleted.
 
