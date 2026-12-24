@@ -17,7 +17,7 @@ Before that: **1,200 to 1,300 images a day** in production on an aquaculture com
 
 **[fish-annotation-portfolio](https://github.com/aridahsandodul/fish-annotation-portfolio)**: the work. Exports, schemas, screenshots, and a guidelines document taken through 17 dated revisions with recorded reasons.
 
-**[annotation-export-qa](https://github.com/aridahsandodul/annotation-export-qa)**: the checks that read an export and report what is wrong with it. **Its main document is a record of 5 checks I wrote that were wrong**, why each was wrong, and which ones I deleted.
+**[annotation-export-qa](https://github.com/aridahsandodul/annotation-export-qa)**: the checks that read an export and report what is wrong with it. **Its main document records 5 wrong checks**, why each was wrong, and which ones were deleted.
 
 **[coco-export-audit](https://github.com/aridahsandodul/coco-export-audit)**: the same kind of checks for COCO exports, plus a cross-check against a Datumaro export of the same task. On 2 exports from the portfolio, it reports every documented defect that lives in the JSON, and nothing else. Its tests catch all 86 deliberately broken copies of its code.
 
